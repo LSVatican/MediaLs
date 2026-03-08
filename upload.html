@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediaLs - Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="rgb-card">
+        <h2>Unggah ke MediaLs</h2>
+        <input type="file" id="fileInput" multiple style="display:none" onchange="startUpload(false)">
+        <input type="file" id="folderInput" webkitdirectory style="display:none" onchange="startUpload(true)">
+        
+        <div style="text-align: center;">
+            <button onclick="document.getElementById('fileInput').click()">Pilih File</button>
+            <button onclick="document.getElementById('folderInput').click()">Pilih Folder</button>
+        </div>
+
+        <div id="uploadInfo" style="margin-top: 20px; text-align: center; display: none;">
+            <p id="fileNameDisplay"></p>
+            <p id="fileSizeDisplay"></p>
+            <div class="progress-container" id="progCont">
+                <div class="progress-bar" id="progBar"></div>
+            </div>
+        </div>
+        
+        <button onclick="location.href='index.html'">Kembali</button>
+    </div>
+
+    <div class="watermark">LS VATICAN</div>
+    <script src="script.js"></script>
+</body>
+</html>

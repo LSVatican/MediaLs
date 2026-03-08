@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MediaLs - Beranda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="rgb-card">
+        <h1>MediaLs</h1>
+        <div style="text-align: center;">
+            <button onclick="location.href='upload.html'">Unggah File Baru</button>
+        </div>
+    </div>
+
+    <div class="rgb-card">
+        <input type="text" id="searchBar" placeholder="Cari file..." onkeyup="searchFile()">
+        <div id="fileList">
+            </div>
+    </div>
+
+    <div class="watermark">LS VATICAN</div>
+    <script src="script.js"></script>
+    <script>displayFiles();</script>
+</body>
+</html>
